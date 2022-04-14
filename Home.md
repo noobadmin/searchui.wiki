@@ -19,7 +19,7 @@
 ## Next
 
 - [ ] feature testing with React Testing Library
-- [ ] continuous deployment to GitHub Pages
+- [x] continuous deployment to GitHub Pages => https://data.panosc.eu
 - [ ] let user adjust limit
 - [ ] show institute in simple view
 - [ ] detailed view toggle:
