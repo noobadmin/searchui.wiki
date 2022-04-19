@@ -9,17 +9,18 @@
 4. [x] remove/adjust filters
    - remove title/text fields
    - type: proposal/publication
-   - [ ] review filter groups
 5. [x] techniques simple drop-down
 6. [x] make limit (number of results to fetch) configurable
+7. [x] range filter: min/max/unit
+8. [x] homepage content
 9. [x] transfer repo to `panosc-eu` org
-7. [ ] range filter: min/max/unit
-8. [ ] homepage content
 
 ## Next
 
-- [ ] feature testing with React Testing Library
 - [x] continuous deployment to GitHub Pages => https://data.panosc.eu
+- [ ] minor design adjustments (max page width, spaces around min/max/unit fields, smaller font size for filter fields, ExPaNDS logo, etc.)
+- [ ] review filter groups feature (simplify code if no grouping is needed for now)
+- [ ] feature testing with React Testing Library
 - [ ] let user adjust limit
 - [ ] show institute in simple view
 - [ ] detailed view toggle:
