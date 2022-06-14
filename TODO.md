@@ -28,6 +28,7 @@
   - [ ] datasets matching the filters (make it clear that there may be more)
 - [ ] expandable description in both simple and detailed views
 - [ ] fancy scoring indicator
+- [ ] improve UX of filters UI on mobile (button to apply filters instead of debounce)
 - [ ] techniques auto-complete drop-down
 - [ ] release date filter
 - [ ] footer/privacy statement?
