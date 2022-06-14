@@ -19,7 +19,7 @@
 
 - [x] continuous deployment to GitHub Pages => https://data.panosc.eu
 - [ ] minor design adjustments (max page width, spaces around min/max/unit fields, smaller font size for filter fields, ExPaNDS logo, etc.)
-- [ ] review filter groups feature (simplify code if no grouping is needed for now)
+- [x] review filter groups feature (simplify code if no grouping is needed for now)
 - [ ] feature testing with React Testing Library
 - [ ] let user adjust limit
 - [ ] show institute in simple view
