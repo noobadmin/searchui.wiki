@@ -37,9 +37,11 @@
 - [ ] debug query URL/params at the bottom
 - [ ] let user adjust limit
 - [ ] feature testing with React Testing Library
+- [ ] feedback from Andy: "It would be great to have the results numbered per entry"
 
 ## Ideas/long term
 
+- Filter by facility
 - Domain-specific portals
 - Contextualisation of the UI to get more relevant search filers (user choice? automatic based on technique?)
 - Include filters in scoring (e.g. param filter matching 1/1000 datasets in a document vs 1000/1000 datasets in another)
