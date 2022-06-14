@@ -23,10 +23,10 @@
 - [ ] minor design adjustments (max page width, spaces around min/max/unit fields, smaller font size for filter fields, ExPaNDS logo, etc.)
 - [ ] suggested searches on homepage (text field placeholder + links under text field)
 - [ ] show institute in simple view
-- [ ] detailed view toggle:
-  - [ ] full title
+- [ ] expandable detailed view:
+  - [x] full title and description
+  - [ ] expanding/collapsing one item expands/collapses all items (while maintaining scrolling position)
   - [ ] datasets matching the filters (make it clear that there may be more)
-- [ ] expandable description in both simple and detailed views
 - [ ] fancy scoring indicator
 - [ ] improve UX of filters UI on mobile (button to apply filters instead of debounce)
 - [ ] techniques auto-complete drop-down
