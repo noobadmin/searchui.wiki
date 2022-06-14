@@ -18,23 +18,23 @@
 ## Next
 
 - [x] continuous deployment to GitHub Pages => https://data.panosc.eu
-- [ ] minor design adjustments (max page width, spaces around min/max/unit fields, smaller font size for filter fields, ExPaNDS logo, etc.)
+- [x] way to provide feedback
 - [x] review filter groups feature (simplify code if no grouping is needed for now)
-- [ ] feature testing with React Testing Library
+- [ ] minor design adjustments (max page width, spaces around min/max/unit fields, smaller font size for filter fields, ExPaNDS logo, etc.)
+- [ ] suggested searches on homepage (text field placeholder + links under text field)
 - [ ] show institute in simple view
 - [ ] detailed view toggle:
   - [ ] full title
   - [ ] datasets matching the filters (make it clear that there may be more)
 - [ ] expandable description in both simple and detailed views
 - [ ] fancy scoring indicator
-- [x] way to provide feedback
 - [ ] techniques auto-complete drop-down
 - [ ] release date filter
-- [ ] suggested searches on homepage (text field placeholder + links under text field)
 - [ ] footer/privacy statement?
 - [ ] track queries so we know what people search for? (in back-end?)
 - [ ] debug query URL/params at the bottom
 - [ ] let user adjust limit
+- [ ] feature testing with React Testing Library
 
 ## Ideas/long term
 
