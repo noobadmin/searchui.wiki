@@ -28,7 +28,7 @@
   - [ ] datasets matching the filters (make it clear that there may be more)
 - [ ] expandable description in both simple and detailed views
 - [ ] fancy scoring indicator
-- [ ] way to provide feedback
+- [x] way to provide feedback
 - [ ] techniques auto-complete drop-down
 - [ ] release date filter
 - [ ] suggested searches on homepage (text field placeholder + links under text field)
