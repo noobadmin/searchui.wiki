@@ -21,7 +21,6 @@
 - [ ] minor design adjustments (max page width, spaces around min/max/unit fields, smaller font size for filter fields, ExPaNDS logo, etc.)
 - [x] review filter groups feature (simplify code if no grouping is needed for now)
 - [ ] feature testing with React Testing Library
-- [ ] let user adjust limit
 - [ ] show institute in simple view
 - [ ] detailed view toggle:
   - [ ] full title
@@ -35,6 +34,7 @@
 - [ ] footer/privacy statement?
 - [ ] track queries so we know what people search for? (in back-end?)
 - [ ] debug query URL/params at the bottom
+- [ ] let user adjust limit
 
 ## Ideas/long term
 
