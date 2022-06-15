@@ -25,7 +25,7 @@
 - [ ] show institute in simple view
 - [ ] expandable detailed view:
   - [x] full title and description
-  - [ ] expanding/collapsing one item expands/collapses all items (while maintaining scrolling position)
+  - [x] expanding/collapsing one item expands/collapses all items (while maintaining scrolling position)
   - [ ] datasets matching the filters (make it clear that there may be more)
   - [ ] members (always visible in detailed mode, but lazy-loaded for each document on scroll)
 - [ ] fancy scoring indicator
