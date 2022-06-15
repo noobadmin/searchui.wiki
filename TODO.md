@@ -20,6 +20,7 @@
 - [x] continuous deployment to GitHub Pages => https://data.panosc.eu
 - [x] way to provide feedback
 - [x] review filter groups feature (simplify code if no grouping is needed for now)
+- [x] generate list of facilities dynamically on homepage
 - [ ] minor design adjustments (max page width, spaces around min/max/unit fields, smaller font size for filter fields, ExPaNDS logo, etc.)
 - [ ] suggested searches on homepage (text field placeholder + links under text field)
 - [ ] show institute in simple view
