@@ -27,8 +27,8 @@
   - [x] full title and description
   - [x] expanding/collapsing one item expands/collapses all items (while maintaining scrolling position)
   - [ ] datasets matching the filters (make it clear that there may be more)
-  - [ ] members (always visible in detailed mode, but lazy-loaded for each document on scroll)
-- [ ] fancy scoring indicator
+  - [x] members
+- [x] fancy scoring indicator
 - [ ] improve UX of filters UI on mobile (button to apply filters instead of debounce)
 - [ ] techniques auto-complete drop-down
 - [ ] release date filter
