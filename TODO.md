@@ -21,9 +21,9 @@
 - [x] way to provide feedback
 - [x] review filter groups feature (simplify code if no grouping is needed for now)
 - [x] generate list of facilities dynamically on homepage
-- [ ] minor design adjustments (max page width, spaces around min/max/unit fields, smaller font size for filter fields, ExPaNDS logo, etc.)
-- [ ] suggested searches on homepage (text field placeholder + links under text field)
-- [ ] show institute in simple view
+- [x] minor design adjustments (max page width, spaces around min/max/unit fields, smaller font size for filter fields, footer, ExPaNDS logo, etc.)
+- [x] suggested searches on homepage (text field placeholder + links under text field)
+- [x] show institute in simple view
 - [ ] expandable detailed view:
   - [x] full title and description
   - [x] expanding/collapsing one item expands/collapses all items (while maintaining scrolling position)
@@ -33,10 +33,10 @@
 - [ ] improve UX of filters UI on mobile (button to apply filters instead of debounce)
 - [ ] techniques auto-complete drop-down
 - [ ] release date filter
-- [ ] footer/privacy statement?
+- [ ] privacy statement
 - [ ] track queries so we know what people search for? (in back-end?)
 - [ ] debug query URL/params at the bottom
-- [ ] let user adjust limit
+- [x] let user adjust limit
 - [ ] feature testing with React Testing Library
 - [ ] feedback from Andy: "It would be great to have the results numbered per entry"
 
