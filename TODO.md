@@ -39,6 +39,7 @@
 - [x] let user adjust limit
 - [ ] feature testing with React Testing Library
 - [ ] feedback from Andy: "It would be great to have the results numbered per entry"
+- [ ] feedback from Andy: links to facilities on homepage should go to their respective data portals
 
 ## Ideas/long term
 
